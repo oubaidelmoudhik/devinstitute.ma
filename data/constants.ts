@@ -80,15 +80,21 @@ export const PROJECTS = [
     imgLink: "/assets/img/portfolio/blueguide.webp",
   },
   {
-    title: "Tip Splitter App",
-    technology: "React.JS",
-    link: "https://oubaidelmoudhik.github.io/tip-calculator-app-main/",
-    imgLink: "/assets/img/portfolio/tipsplitter.webp",
-  },
-  {
     title: "Gavilia",
     technology: "WordPress",
     link: "https://gavilia.ma/",
     imgLink: "/assets/img/portfolio/gavilia.webp",
+  },
+  {
+    title: "IEM Tétouan",
+    technology: "WordPress",
+    link: "https://iem.ma",
+    imgLink: "/assets/img/portfolio/iemtetouan.webp",
+  },
+  {
+    title: "Lurveen",
+    technology: "WordPress",
+    link: "https://lurveen.com",
+    imgLink: "/assets/img/portfolio/lurveen.webp",
   },
 ];
