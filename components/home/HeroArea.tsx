@@ -1,7 +1,7 @@
 "use client";
 
 import { useTranslation } from "@/i18n";
-import { NUM_CLIENTS, SOCIALS } from "../../data/constants";
+import { NUM_PROJECTS, SOCIALS } from "../../data/constants";
 import Image from "next/image";
 
 const HeroArea = () => {
@@ -41,13 +41,13 @@ const HeroArea = () => {
                       height={50}
                     />
                     <div>
-                      <span className="counter">30</span>
+                      <span className="counter">{NUM_PROJECTS}</span>
                     </div>
                   </div>
                   <h6 className="mb-0">
                     {t("hero_2", "home").replace(
                       "{{count}}",
-                      NUM_CLIENTS.toString()
+                      NUM_PROJECTS.toString()
                     )}
                   </h6>
                 </div>

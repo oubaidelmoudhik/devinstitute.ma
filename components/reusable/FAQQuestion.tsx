@@ -10,7 +10,7 @@ export default function FAQQuestion({
 }: FAQQuestionProps) {
   return (
     <div className="accordion-item">
-      <h2 className="accordion-header">
+      <h3 className="accordion-header">
         <button
           className="accordion-button collapsed"
           type="button"
@@ -21,7 +21,7 @@ export default function FAQQuestion({
         >
           {question}
         </button>
-      </h2>
+      </h3>
       <div
         id={`faqQuestion${id}`}
         // add 'show' classname if wanted to be open by default

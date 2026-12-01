@@ -19,9 +19,9 @@ export function I18nProvider({
   const pathname = usePathname();
   const router = useRouter();
 
-  // If path starts with /fr, it's French; otherwise English
-  const isFrenchRoute = pathname === "/fr" || (pathname ? pathname.startsWith("/fr/") : false);
-  const routeLocale: Locale = isFrenchRoute ? "fr" : (initialLocale || "en");
+  // If path starts with /en, it's English; otherwise French (default)
+  const isEnglishRoute = pathname === "/en" || (pathname ? pathname.startsWith("/en/") : false);
+  const routeLocale: Locale = isEnglishRoute ? "en" : (initialLocale || "fr");
 
   const [locale, setLocale] = useState<Locale>(routeLocale);
 
@@ -36,12 +36,12 @@ export function I18nProvider({
     (newLocale: Locale) => {
       if (!pathname) return;
 
-      if (newLocale === "fr") {
-        const cleanPath = pathname.replace(/^\/fr(\/|$)/, "$1") || "/";
-        const target = cleanPath === "/" ? "/fr" : `/fr${cleanPath}`;
+      if (newLocale === "en") {
+        const cleanPath = pathname.replace(/^\/en(\/|$)/, "$1") || "/";
+        const target = cleanPath === "/" ? "/en" : `/en${cleanPath}`;
         router.push(target);
       } else {
-        const target = pathname.replace(/^\/fr(\/|$)/, "/") || "/";
+        const target = pathname.replace(/^\/en(\/|$)/, "/") || "/";
         router.push(target);
       }
     },

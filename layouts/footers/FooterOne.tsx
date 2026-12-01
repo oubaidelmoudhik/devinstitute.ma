@@ -1,12 +1,14 @@
 "use client";
 
+import Link from "next/link";
 import { useTranslation } from "@/i18n";
-import SubscribeForm from "../../components/reusable/SubscribeForm";
 import { SOCIALS } from "../../data/constants";
 import Logo from "@/components/common/Logo";
 
 const FooterOne = ({ style_2 }: { style_2?: boolean }) => {
-  const { t } = useTranslation(["footer", "common"]);
+  const { t, locale } = useTranslation(["footer", "common"]);
+  const serviceHref = locale === "en" ? "/en/service" : "/service";
+
   return (
     <>
       <footer
@@ -16,7 +18,7 @@ const FooterOne = ({ style_2 }: { style_2?: boolean }) => {
 
         <div className="container">
           <div className="row g-5">
-            <div className="col-12 col-md-6 col-xl">
+            <div className="col-12 col-md-6 col-xl-4">
               <div className="footer-card">
                 <Logo />
 
@@ -51,75 +53,58 @@ const FooterOne = ({ style_2 }: { style_2?: boolean }) => {
               </div>
             </div>
 
-            <div className="col-12 col-md-6 col-xl">
+            <div className="col-12 col-md-6 col-xl-4">
               <div className="footer-card">
                 <h5 className="mb-0">{t("services_1", "home")}</h5>
 
                 <ul className="footer-nav">
                   <li>
-                    <a href="#">
+                    <Link href={serviceHref}>
                       {t("footer_service_1", "footer")}
-                    </a>
+                    </Link>
                   </li>
                   <li>
-                    <a href="#">{t("footer_service_2", "footer")}</a>
+                    <Link href={serviceHref}>
+                      {t("footer_service_2", "footer")}
+                    </Link>
                   </li>
                   <li>
-                    <a href="#">{t("footer_service_3", "footer")}</a>
+                    <Link href={serviceHref}>
+                      {t("footer_service_3", "footer")}
+                    </Link>
                   </li>
                   <li>
-                    <a href="#">{t("footer_service_4", "footer")}</a>
+                    <Link href={serviceHref}>
+                      {t("footer_service_4", "footer")}
+                    </Link>
                   </li>
                   <li>
-                    <a href="#">
+                    <Link href={serviceHref}>
                       {t("footer_service_5", "footer")}
-                    </a>
+                    </Link>
                   </li>
                 </ul>
               </div>
             </div>
 
-            <div className="col-12 col-md-6 col-xl">
-              <div className="footer-card">
-                {/* <h5 className="mb-0">Resources</h5>
-
-                <ul className="footer-nav">
-                  <li>
-                    <a href="#">About Us</a>
-                  </li>
-                  <li>
-                    <a href="#">Portfolio</a>
-                  </li>
-                  <li>
-                    <a href="#">Expert Team</a>
-                  </li>
-                  <li>
-                    <a href="#">Pricing Plan</a>
-                  </li>
-                  <li>
-                    <a href="#">Blog & News</a>
-                  </li>
-                </ul> */}
-              </div>
-            </div>
-
             <div className="col-12 col-md-6 col-xl-4">
               <div className="footer-card">
-                <SubscribeForm />
-
-                {/* <div className="form-check">
-                  <input
-                    className="form-check-input"
-                    type="checkbox"
-                    id="flexCheckDefault"
-                  />
-                  <label
-                    className="form-check-label ps-2"
-                    htmlFor="flexCheckDefault"
-                  >
-                    I agree with the terms and conditions.
-                  </label>
-                </div> */}
+                <h5 className="mb-0">{t("cta_title", "footer")}</h5>
+                <p className="mb-3">{t("cta_subtitle", "footer")}</p>
+                <p className="mb-2">
+                  <a href="tel:+212621360005">+212621360005</a>
+                  {" · "}
+                  <a href="mailto:contact@devagency.ma">contact@devagency.ma</a>
+                </p>
+                <a
+                  href={SOCIALS.whatsapp}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn btn-primary mt-2"
+                >
+                  <span>{t("cta_button", "footer")}</span>
+                  <span>{t("cta_button", "footer")}</span>
+                </a>
               </div>
             </div>
           </div>
@@ -139,13 +124,6 @@ const FooterOne = ({ style_2 }: { style_2?: boolean }) => {
                 )}
               </p>
             </div>
-
-            {/* <div className="col-12 col-lg-6">
-              <div className="footer-bottom-nav">
-                <a href="#">Terms & conditions</a>
-                <a href="#">Privacy policy</a>
-              </div>
-            </div> */}
           </div>
         </div>
 

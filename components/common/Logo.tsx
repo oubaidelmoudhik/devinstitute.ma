@@ -8,7 +8,7 @@ import { I18nContext } from "@/i18n";
 
 export default function Logo({ className }: { className?: string }) {
   const i18nCtx = useContext(I18nContext);
-  const homeLink = i18nCtx?.locale === "fr" ? "/fr" : "/";
+  const homeLink = i18nCtx?.locale === "en" ? "/en" : "/";
 
   return (
     <Link className={className} href={homeLink}>

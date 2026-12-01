@@ -104,7 +104,7 @@ const ProjectArea = () => {
             >
               {PROJECTS.map((project, index) => (
                 <SwiperSlide className="swiper-slide" key={index}>
-                  <ProjectCard {...project} />
+                  <ProjectCard {...project} priority={index < 3} />
                 </SwiperSlide>
               ))}
             </Swiper>

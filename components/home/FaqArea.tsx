@@ -2,7 +2,6 @@
 
 import { useEffect } from "react";
 import FAQQuestion from "../reusable/FAQQuestion";
-import { NUM_CLIENTS } from "../../data/constants";
 import { useTranslation } from "@/i18n";
 import Image from "next/image";
 
@@ -33,8 +32,8 @@ const FaqArea = ({ style_2 }: { style_2?: boolean }) => {
                   <Image src="/assets/img/bg-img/faq.webp" alt="FAQ illustration" width={500} height={400} sizes="(max-width: 992px) 100vw, 50vw" />
 
                 <div className="faq-info d-flex align-items-center">
-                  <h2 className="mb-0">{NUM_CLIENTS}+</h2>
-                  <p className="mb-0">{t("counter_5", "home") || "Clients"}</p>
+                  <h2 className="mb-0">24h</h2>
+                  <p className="mb-0">{t("faq_badge", "home")}</p>
                 </div>
               </div>
             </div>
@@ -44,8 +43,8 @@ const FaqArea = ({ style_2 }: { style_2?: boolean }) => {
                 <div className="accordion" id="faqAccordion">
                   <FAQQuestion
                     id={1}
-                    question={t("faq_10", "home")}
-                    answer={t("faq_11", "home")}
+                    question={t("faq_8", "home")}
+                    answer={t("faq_9", "home")}
                   />
 
                   <FAQQuestion

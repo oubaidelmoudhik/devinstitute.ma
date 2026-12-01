@@ -141,10 +141,10 @@ const HeaderOne = ({ style_2 }: HeaderOneProps) => {
                   <li key={i} className="nav-item">
                     <Link
                       href={
-                        locale === "fr"
+                        locale === "en"
                           ? item.link === "/"
-                            ? "/fr"
-                            : `/fr${item.link}`
+                            ? "/en"
+                            : `/en${item.link}`
                           : item.link
                       }
                       className="nav-link"

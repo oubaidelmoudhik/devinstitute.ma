@@ -39,7 +39,7 @@ const MissionArea = () => {
                 <div className="mission-vision-accordion">
                   <div className="accordion" id="missionVision">
                     <div className="accordion-item">
-                      <h2 className="accordion-header">
+                      <h3 className="accordion-header">
                         <button
                           className="accordion-button"
                           type="button"
@@ -50,7 +50,7 @@ const MissionArea = () => {
                         >
                           {t("mission_4", "home")}
                         </button>
-                      </h2>
+                      </h3>
                       <div
                         id="collapseOne"
                         className="accordion-collapse collapse show"
@@ -63,7 +63,7 @@ const MissionArea = () => {
                     </div>
 
                     <div className="accordion-item">
-                      <h2 className="accordion-header">
+                      <h3 className="accordion-header">
                         <button
                           className="accordion-button collapsed"
                           type="button"
@@ -74,7 +74,7 @@ const MissionArea = () => {
                         >
                           {t("mission_6", "home")}
                         </button>
-                      </h2>
+                      </h3>
                       <div
                         id="collapseTwo"
                         className="accordion-collapse collapse"

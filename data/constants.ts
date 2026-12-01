@@ -1,4 +1,5 @@
-export const NUM_CLIENTS: number = 30;
+export const NUM_PROJECTS: number = 30;
+export const NUM_CLIENTS: number = 25;
 export const COLORS = {
   primaryGreen: "#49a078",
   darkGreen: "#33c1216869ff",
@@ -29,7 +30,7 @@ export const COUNTER_DATA = [
   },
   {
     key: "successful_projects",
-    count: 25,
+    count: NUM_PROJECTS,
     label: "Successful Projects",
     description:
       "From landing pages to complex websites, each solution built to get results",

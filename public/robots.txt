@@ -3,10 +3,10 @@ Allow: /
 Allow: /service
 Allow: /contact
 Allow: /blog
-Allow: /fr
-Allow: /fr/service
-Allow: /fr/contact
-Allow: /fr/blog
+Allow: /en
+Allow: /en/service
+Allow: /en/contact
+Allow: /en/blog
 Disallow: /api/
 Disallow: /admin/
 Disallow: /admin

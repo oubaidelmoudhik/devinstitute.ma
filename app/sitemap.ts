@@ -12,20 +12,20 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 1,
       alternates: {
         languages: {
-          en: baseUrl,
-          fr: `${baseUrl}/fr`,
+          fr: baseUrl,
+          en: `${baseUrl}/en`,
         },
       },
     },
     {
-      url: `${baseUrl}/fr`,
+      url: `${baseUrl}/en`,
       lastModified: new Date(),
       changeFrequency: 'monthly' as const,
       priority: 1,
       alternates: {
         languages: {
-          en: baseUrl,
-          fr: `${baseUrl}/fr`,
+          fr: baseUrl,
+          en: `${baseUrl}/en`,
         },
       },
     },
@@ -36,20 +36,20 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.9,
       alternates: {
         languages: {
-          en: `${baseUrl}/service`,
-          fr: `${baseUrl}/fr/service`,
+          fr: `${baseUrl}/service`,
+          en: `${baseUrl}/en/service`,
         },
       },
     },
     {
-      url: `${baseUrl}/fr/service`,
+      url: `${baseUrl}/en/service`,
       lastModified: new Date(),
       changeFrequency: 'monthly' as const,
       priority: 0.9,
       alternates: {
         languages: {
-          en: `${baseUrl}/service`,
-          fr: `${baseUrl}/fr/service`,
+          fr: `${baseUrl}/service`,
+          en: `${baseUrl}/en/service`,
         },
       },
     },
@@ -60,20 +60,20 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.8,
       alternates: {
         languages: {
-          en: `${baseUrl}/contact`,
-          fr: `${baseUrl}/fr/contact`,
+          fr: `${baseUrl}/contact`,
+          en: `${baseUrl}/en/contact`,
         },
       },
     },
     {
-      url: `${baseUrl}/fr/contact`,
+      url: `${baseUrl}/en/contact`,
       lastModified: new Date(),
       changeFrequency: 'monthly' as const,
       priority: 0.8,
       alternates: {
         languages: {
-          en: `${baseUrl}/contact`,
-          fr: `${baseUrl}/fr/contact`,
+          fr: `${baseUrl}/contact`,
+          en: `${baseUrl}/en/contact`,
         },
       },
     },
@@ -84,20 +84,20 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.8,
       alternates: {
         languages: {
-          en: `${baseUrl}/blog`,
-          fr: `${baseUrl}/fr/blog`,
+          fr: `${baseUrl}/blog`,
+          en: `${baseUrl}/en/blog`,
         },
       },
     },
     {
-      url: `${baseUrl}/fr/blog`,
+      url: `${baseUrl}/en/blog`,
       lastModified: new Date(),
       changeFrequency: 'weekly' as const,
       priority: 0.8,
       alternates: {
         languages: {
-          en: `${baseUrl}/blog`,
-          fr: `${baseUrl}/fr/blog`,
+          fr: `${baseUrl}/blog`,
+          en: `${baseUrl}/en/blog`,
         },
       },
     },
@@ -111,20 +111,20 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.6,
       alternates: {
         languages: {
-          en: `${baseUrl}/blog/${post.slug}`,
-          fr: `${baseUrl}/fr/blog/${post.slug}`,
+          fr: `${baseUrl}/blog/${post.slug}`,
+          en: `${baseUrl}/en/blog/${post.slug}`,
         },
       },
     },
     {
-      url: `${baseUrl}/fr/blog/${post.slug}`,
+      url: `${baseUrl}/en/blog/${post.slug}`,
       lastModified: new Date(),
       changeFrequency: 'monthly' as const,
       priority: 0.6,
       alternates: {
         languages: {
-          en: `${baseUrl}/blog/${post.slug}`,
-          fr: `${baseUrl}/fr/blog/${post.slug}`,
+          fr: `${baseUrl}/blog/${post.slug}`,
+          en: `${baseUrl}/en/blog/${post.slug}`,
         },
       },
     },

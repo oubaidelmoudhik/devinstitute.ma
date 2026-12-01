@@ -4,7 +4,7 @@ import Breacrumb from "@/components/common/Breacrumb"
 import BlogDetailsArea from "@/components/blog-details/BlogDetailsArea"
 import Cta2Area from "@/components/home/Cta2Area"
 import { BLOG_POSTS, BLOG_CATEGORIES, getBlogPostBySlug } from "@/data/blog-data"
-import blogEn from "@/i18n/en/blog.json"
+import blogFr from "@/i18n/fr/blog.json"
 
 export function generateStaticParams() {
   return BLOG_POSTS.map((post) => ({ slug: post.slug }))
@@ -19,12 +19,12 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const post = getBlogPostBySlug(slug)
 
   if (!post) {
-    return { title: "Post Not Found" }
+    return { title: "Article non trouvé" }
   }
 
-  const title = (blogEn as Record<string, string>)[post.title] || post.title
+  const title = (blogFr as Record<string, string>)[post.title] || post.title
   const description =
-    (blogEn as Record<string, string>)[post.excerpt] || post.excerpt
+    (blogFr as Record<string, string>)[post.excerpt] || post.excerpt
 
   return {
     title,
@@ -32,15 +32,21 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     alternates: {
       canonical: `https://devagency.ma/blog/${slug}`,
       languages: {
-        en: `https://devagency.ma/blog/${slug}`,
-        fr: `https://devagency.ma/fr/blog/${slug}`,
+        fr: `https://devagency.ma/blog/${slug}`,
+        en: `https://devagency.ma/en/blog/${slug}`,
         "x-default": `https://devagency.ma/blog/${slug}`,
       },
     },
     openGraph: {
-      title: `${title} | Dev Agency`,
+      title: `${title} | DEV Agency`,
       description,
       url: `https://devagency.ma/blog/${slug}`,
+      locale: "fr_MA",
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: `${title} | DEV Agency`,
+      description,
     },
   }
 }

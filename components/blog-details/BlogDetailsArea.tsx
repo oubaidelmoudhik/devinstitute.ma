@@ -79,7 +79,7 @@ const BlogDetailsArea = ({ slug }: BlogDetailsAreaProps) => {
   )
 
   const post = getBlogPostBySlug(slug || BLOG_POSTS[0]?.slug || "")
-  const blogPrefix = locale === "fr" ? "/fr/blog" : "/blog"
+  const blogPrefix = locale === "en" ? "/en/blog" : "/blog"
 
   const navigateRandom = useCallback(() => {
     const currentSlug = post?.slug || ""

@@ -54,8 +54,8 @@ const BlogArea = () => {
   const pathname = usePathname()
 
   const i18nCtx = useContext(I18nContext)
-  const locale = i18nCtx?.locale || "en"
-  const blogPrefix = locale === "fr" ? "/fr/blog" : "/blog"
+  const locale = i18nCtx?.locale || "fr"
+  const blogPrefix = locale === "en" ? "/en/blog" : "/blog"
   const blogT = useMemo(() => createBlogTranslator(locale), [locale])
 
   const [searchQuery, setSearchQuery] = useState(searchParams.get("search") || "")

@@ -7,23 +7,43 @@ import ProjectArea from "@/components/home/ProjectArea";
 import UnderHero from "@/components/home/UnderHero";
 import type { Metadata } from "next";
 
+const homeTitle =
+  "Agence web à Tétouan | Création de site web, WordPress, Shopify | DEV Agency";
+const homeDescription =
+  "Agence web à Tétouan, Maroc. Création de sites web professionnels, WordPress, Shopify et Next.js conçus pour attirer des clients. Démo gratuite sous 24h.";
+
 export const metadata: Metadata = {
-  title: "Home",
-  description:
-    "Welcome to Dev Agency, your trusted web development partner in Morocco. We create modern, responsive websites and web applications.",
+  title: {
+    absolute: homeTitle,
+  },
+  description: homeDescription,
   alternates: {
     canonical: "https://devagency.ma",
     languages: {
-      en: "https://devagency.ma",
-      fr: "https://devagency.ma/fr",
+      fr: "https://devagency.ma",
+      en: "https://devagency.ma/en",
       "x-default": "https://devagency.ma",
     },
   },
   openGraph: {
-    title: "Home | Dev Agency",
-    description:
-      "Welcome to Dev Agency, your trusted web development partner in Morocco.",
+    title: homeTitle,
+    description: homeDescription,
     url: "https://devagency.ma",
+    locale: "fr_MA",
+    images: [
+      {
+        url: "/assets/img/og-image.png",
+        width: 1200,
+        height: 630,
+        alt: "DEV Agency – Agence web à Tétouan",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: homeTitle,
+    description: homeDescription,
+    images: ["/assets/img/og-image.png"],
   },
 };
 
@@ -33,15 +53,10 @@ const Home = () => {
       <HeroArea />
       <UnderHero />
       <MissionArea />
-      {/* <ServiceArea /> */}
       <ProjectArea />
       <CategoryArea />
       <ProcessArea />
-      {/* <TeamArea /> */}
       <FaqArea />
-      {/* <PriceArea /> */}
-      {/* <TestimonialArea /> */}
-      {/* <BlogArea /> */}
     </>
   );
 };

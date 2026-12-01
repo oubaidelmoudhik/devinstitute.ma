@@ -1,18 +1,18 @@
 {
-  "company_1": "Creative agency specializing in modern design and development.",
-  "newsletter_1": "Stay Updated",
-  "newsletter_2": "Subscribe to our newsletter for the latest updates and insights.",
-  "newsletter_3": "Enter your email address",
-  "copyright_1": "© 2025 Dev Agency. All rights reserved.",
+  "company_1": "Web agency in Tetouan building fast WordPress, Shopify, and Next.js sites that bring you clients.",
+  "cta_title": "Start Your Project",
+  "cta_subtitle": "Get a free demo within 24h. Based in Tetouan, serving businesses across Morocco.",
+  "cta_button": "Free Demo Within 24h",
+  "copyright_1": "© {{year}} DEV Agency. All rights reserved.",
   "link_1": "Privacy Policy",
   "link_2": "Terms of Service",
   "social_1": "Follow us on Facebook",
   "social_2": "Follow us on Instagram",
   "social_3": "Contact us on WhatsApp",
 
-  "footer_service_1": "Web Development",
-  "footer_service_2": "UI/UX Design",
-  "footer_service_3": "Mobile Apps Design",
-  "footer_service_4": "SaaS Design",
-  "footer_service_5": "Webflow Design"
+  "footer_service_1": "Business & Showcase Websites",
+  "footer_service_2": "WordPress Development",
+  "footer_service_3": "Shopify E-commerce",
+  "footer_service_4": "Next.js & React Web Apps",
+  "footer_service_5": "Local SEO & Maintenance"
 }

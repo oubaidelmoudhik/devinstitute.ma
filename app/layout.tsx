@@ -24,20 +24,21 @@ const unbounded = Unbounded({
 export const metadata: Metadata = {
   metadataBase: new URL("https://devagency.ma"),
   title: {
-    default: "Dev Agency – Web Development Agency in Morocco",
-    template: "%s | Dev Agency",
+    default: "Agence web à Tétouan | Création de site web, WordPress, Shopify | DEV Agency",
+    template: "%s | DEV Agency",
   },
   description:
-    "Professional web development services in Morocco. We create modern, responsive websites and web applications for businesses.",
+    "Agence web à Tétouan, Maroc. Création de sites web professionnels, boutiques Shopify, WordPress et applications Next.js sur mesure.",
   keywords: [
-    "web development",
-    "Morocco",
-    "website design",
-    "web applications",
+    "agence web Tétouan",
+    "création site web Maroc",
+    "WordPress",
+    "Shopify",
+    "développement web",
   ],
-  authors: [{ name: "Dev Agency" }],
-  creator: "Dev Agency",
-  publisher: "Dev Agency",
+  authors: [{ name: "DEV Agency" }],
+  creator: "DEV Agency",
+  publisher: "DEV Agency",
   formatDetection: {
     email: false,
     address: false,
@@ -48,19 +49,27 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: "website",
-    locale: "en_US",
-    siteName: "Dev Agency",
-    title: "Dev Agency – Web Development Agency in Morocco",
+    locale: "fr_MA",
+    siteName: "DEV Agency",
+    title: "Agence web à Tétouan | Création de site web, WordPress, Shopify | DEV Agency",
     description:
-      "Professional web development services in Morocco. We create modern, responsive websites and web applications for businesses.",
+      "Agence web à Tétouan, Maroc. Création de sites web professionnels, boutiques Shopify, WordPress et applications Next.js sur mesure.",
     url: "https://devagency.ma",
+    images: [
+      {
+        url: "/assets/img/og-image.png",
+        width: 1200,
+        height: 630,
+        alt: "DEV Agency – Agence web à Tétouan",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Dev Agency – Web Development Agency in Morocco",
+    title: "Agence web à Tétouan | Création de site web, WordPress, Shopify | DEV Agency",
     description:
-      "Professional web development services in Morocco. We create modern, responsive websites and web applications for businesses.",
-    creator: "@devinstitute",
+      "Agence web à Tétouan, Maroc. Création de sites web professionnels, boutiques Shopify, WordPress et applications Next.js sur mesure.",
+    images: ["/assets/img/og-image.png"],
   },
   robots: {
     index: true,
@@ -82,7 +91,7 @@ export default function RootLayout({
 }) {
   return (
     <html
-      lang="en"
+      lang="fr"
       className={`${raleway.variable} ${unbounded.variable}`}
     >
       <head>
