@@ -1,6 +1,11 @@
  
 
-const SearchArea = ({setSearchOpen, isSearchOpen} : any) => {
+interface SearchAreaProps {
+  setSearchOpen: (open: boolean) => void;
+  isSearchOpen: boolean;
+}
+
+const SearchArea = ({ setSearchOpen, isSearchOpen }: SearchAreaProps) => {
   return (
     <>
       <div className={`search-bg-overlay ${isSearchOpen ? 'open' : ''}`} id="searchOverlay" onClick={() => setSearchOpen(false)}></div>

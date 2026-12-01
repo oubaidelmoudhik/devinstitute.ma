@@ -1,17 +1,13 @@
 "use client";
 
-import { ReactNode, useState, useEffect } from "react";
+import { ReactNode, useState, useEffect, useMemo, useCallback } from "react";
+import { usePathname, useRouter } from "next/navigation";
 import {
   I18nContext,
   I18nContextType,
   createTranslationFunction,
 } from "./index";
-import { i18nConfig, Locale } from "./config";
-
-interface I18nProviderProps {
-  children: ReactNode;
-  locale?: Locale;
-}
+import { Locale } from "./config";
 
 export function I18nProvider({
   children,
@@ -20,72 +16,47 @@ export function I18nProvider({
   children: ReactNode;
   initialLocale?: Locale;
 }) {
-  const [locale, setLocale] = useState<Locale>(
-    initialLocale || i18nConfig.defaultLocale
-  );
-  const [mounted, setMounted] = useState(false);
+  const pathname = usePathname();
+  const router = useRouter();
 
-  // Function to detect system language preference
-  const getSystemLanguage = (): Locale => {
-    if (typeof window !== "undefined") {
-      const browserLang = navigator.language.split("-")[0];
-      return browserLang === "fr" ? "fr" : "en";
-    }
-    return i18nConfig.defaultLocale;
-  };
+  // If path starts with /fr, it's French; otherwise English
+  const isFrenchRoute = pathname === "/fr" || (pathname ? pathname.startsWith("/fr/") : false);
+  const routeLocale: Locale = isFrenchRoute ? "fr" : (initialLocale || "en");
+
+  const [locale, setLocale] = useState<Locale>(routeLocale);
 
   useEffect(() => {
-    setMounted(true);
-    const savedLanguage = localStorage.getItem("language") as Locale;
-    const savedOverride = localStorage.getItem("languageOverride") === "true";
-
-    if (savedLanguage && savedOverride) {
-      // User has manually set a language
-      setLocale(savedLanguage);
-    } else {
-      // Use system preference as default
-      const systemLanguage = getSystemLanguage();
-      setLocale(systemLanguage);
+    setLocale(routeLocale);
+    if (typeof document !== "undefined") {
+      document.documentElement.lang = routeLocale;
     }
-  }, []);
+  }, [routeLocale]);
 
-  // Listen for system language changes when no user override
-  useEffect(() => {
-    if (!mounted) return;
+  const changeLocale = useCallback(
+    (newLocale: Locale) => {
+      if (!pathname) return;
 
-    const handleLanguageChange = () => {
-      const savedOverride = localStorage.getItem("languageOverride") === "true";
-      if (!savedOverride) {
-        const systemLanguage = getSystemLanguage();
-        setLocale(systemLanguage);
+      if (newLocale === "fr") {
+        const cleanPath = pathname.replace(/^\/fr(\/|$)/, "$1") || "/";
+        const target = cleanPath === "/" ? "/fr" : `/fr${cleanPath}`;
+        router.push(target);
+      } else {
+        const target = pathname.replace(/^\/fr(\/|$)/, "/") || "/";
+        router.push(target);
       }
-    };
+    },
+    [pathname, router],
+  );
 
-    // Listen for language changes (though browser APIs are limited)
-    window.addEventListener("languagechange", handleLanguageChange);
-    return () =>
-      window.removeEventListener("languagechange", handleLanguageChange);
-  }, [mounted]);
+  const t = useMemo(() => createTranslationFunction(locale), [locale]);
 
-  const t = createTranslationFunction(locale);
-
-  const changeLocale = (newLocale: Locale) => {
-    setLocale(newLocale);
-    localStorage.setItem("language", newLocale);
-    localStorage.setItem("languageOverride", "true");
-  };
-
-  const resetToSystem = () => {
-    const systemLanguage = getSystemLanguage();
-    setLocale(systemLanguage);
-    localStorage.removeItem("language");
-    localStorage.setItem("languageOverride", "false");
-  };
-
-  const contextValue: I18nContextType = { locale, t, changeLocale };
+  const contextValue: I18nContextType = useMemo(
+    () => ({ locale, t, changeLocale }),
+    [locale, t, changeLocale],
+  );
 
   return (
-    <I18nContext.Provider value={{ ...contextValue, resetToSystem }}>
+    <I18nContext.Provider value={contextValue}>
       {children}
     </I18nContext.Provider>
   );

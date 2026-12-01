@@ -1,7 +1,5 @@
 "use client";
 
-export const dynamic = "force-dynamic";
-
 import Breacrumb from "@/components/common/Breacrumb";
 import Cta2Area from "@/components/home/Cta2Area";
 import Link from "next/link";

@@ -58,7 +58,7 @@ const Breacrumb = ({
         data-speed="0.6"
         style={{
           backgroundImage: `url(${
-            background ? background : "/assets/img/bg-img/32.webp"
+            background ? background : "/assets/img/bg-img/services.webp"
           })`,
           backgroundAttachment: "fixed",
         }}
@@ -93,7 +93,7 @@ const Breacrumb = ({
               data-wow-delay="1000ms"
             >
               <li>
-                <Link href="/">{t("nav_1", "navigation")}</Link>
+                <Link href={locale === "fr" ? "/fr" : "/"}>{t("nav_1", "navigation")}</Link>
               </li>
               <li>{displaySubtitle}</li>
             </ul>

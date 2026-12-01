@@ -1,11 +1,12 @@
 import { useEffect } from "react";
 import Link from "next/link";
 import Image from "next/image";
+import Icon from "@/components/common/Icon";
 
 const ServiceDetailsArea = () => {
   useEffect(() => {
     if (typeof window !== "undefined") {
-      // @ts-ignore - Bootstrap JS bundle doesn't have type definitions
+      // @ts-expect-error - Bootstrap JS bundle doesn't have type definitions
       import("bootstrap/dist/js/bootstrap.bundle.min.js");
     }
   }, []);
@@ -46,24 +47,18 @@ const ServiceDetailsArea = () => {
 
                 <ul className="list-unstyled">
                   <li>
-                    <span className="material-symbols-outlined">
-                      check_circle
-                    </span>
+                    <Icon name="check" size={16} />
                     Sed nisl fusce est consequat mollis habitasse facilisi
                     rutrum nisle.
                   </li>
 
                   <li>
-                    <span className="material-symbols-outlined">
-                      check_circle
-                    </span>
+                    <Icon name="check" size={16} />
                     Cubilia quisque ad accumsan lorem platea elementum nisl
                     curabitur dapibus.
                   </li>
                   <li>
-                    <span className="material-symbols-outlined">
-                      check_circle
-                    </span>
+                    <Icon name="check" size={16} />
                     Egestas magnis sapien hack vehicula condimentum dui enim
                     justo site.
                   </li>
@@ -230,41 +225,31 @@ const ServiceDetailsArea = () => {
                     <li>
                       <Link href="/service-details">
                         Digital Marketing
-                        <span className="material-symbols-outlined">
-                          arrow_forward
-                        </span>
+                        <Icon name="arrow_forward" size={18} />
                       </Link>
                     </li>
                     <li>
                       <Link href="/service-details">
                         Web Development
-                        <span className="material-symbols-outlined">
-                          arrow_forward
-                        </span>
+                        <Icon name="arrow_forward" size={18} />
                       </Link>
                     </li>
                     <li>
                       <Link href="/service-details">
                         Mobile Apps
-                        <span className="material-symbols-outlined">
-                          arrow_forward
-                        </span>
+                        <Icon name="arrow_forward" size={18} />
                       </Link>
                     </li>
                     <li>
                       <Link href="/service-details">
                         UI/UX Design
-                        <span className="material-symbols-outlined">
-                          arrow_forward
-                        </span>
+                        <Icon name="arrow_forward" size={18} />
                       </Link>
                     </li>
                     <li>
                       <Link href="/service-details">
                         Animation Design
-                        <span className="material-symbols-outlined">
-                          arrow_forward
-                        </span>
+                        <Icon name="arrow_forward" size={18} />
                       </Link>
                     </li>
                   </ul>

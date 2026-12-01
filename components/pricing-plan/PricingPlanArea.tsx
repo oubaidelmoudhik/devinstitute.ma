@@ -20,11 +20,11 @@ const PricingPlanArea = () => {
                 </div>
 
                 <ul className="price-description list-unstyled">
-                  <li><span className="material-symbols-outlined">check</span> Web & Mobile</li>
-                  <li><span className="material-symbols-outlined">check</span> UI Design Create</li>
-                  <li><span className="material-symbols-outlined">check</span> Blockchain Development</li>
-                  <li><span className="material-symbols-outlined">check</span> Full Website Design System</li>
-                  <li><span className="material-symbols-outlined">check</span> One Year Support Included</li>
+                  <li><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17 4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> Web & Mobile</li>
+                  <li><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17 4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> UI Design Create</li>
+                  <li><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17 4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> Blockchain Development</li>
+                  <li><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17 4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> Full Website Design System</li>
+                  <li><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17 4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> One Year Support Included</li>
                 </ul>
 
                 <div className="choose-plan">
@@ -44,11 +44,11 @@ const PricingPlanArea = () => {
                 </div>
 
                 <ul className="price-description list-unstyled">
-                  <li><span className="material-symbols-outlined">check</span> Web & Mobile</li>
-                  <li><span className="material-symbols-outlined">check</span> UI Design Create</li>
-                  <li><span className="material-symbols-outlined">check</span> Blockchain Development</li>
-                  <li><span className="material-symbols-outlined">check</span> Full Website Design System</li>
-                  <li><span className="material-symbols-outlined">check</span> One Year Support Included</li>
+                  <li><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17 4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> Web & Mobile</li>
+                  <li><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17 4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> UI Design Create</li>
+                  <li><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17 4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> Blockchain Development</li>
+                  <li><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17 4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> Full Website Design System</li>
+                  <li><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17 4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> One Year Support Included</li>
                 </ul>
 
                 <div className="choose-plan">
@@ -68,11 +68,11 @@ const PricingPlanArea = () => {
                 </div>
 
                 <ul className="price-description list-unstyled">
-                  <li><span className="material-symbols-outlined">check</span> Web & Mobile</li>
-                  <li><span className="material-symbols-outlined">check</span> UI Design Create</li>
-                  <li><span className="material-symbols-outlined">check</span> Blockchain Development</li>
-                  <li><span className="material-symbols-outlined">check</span> Full Website Design System</li>
-                  <li><span className="material-symbols-outlined">check</span> One Year Support Included</li>
+                  <li><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17 4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> Web & Mobile</li>
+                  <li><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17 4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> UI Design Create</li>
+                  <li><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17 4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> Blockchain Development</li>
+                  <li><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17 4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> Full Website Design System</li>
+                  <li><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17 4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> One Year Support Included</li>
                 </ul>
 
                 <div className="choose-plan">

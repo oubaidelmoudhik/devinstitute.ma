@@ -6,11 +6,11 @@ import { NUM_CLIENTS } from "../../data/constants";
 import { useTranslation } from "@/i18n";
 import Image from "next/image";
 
-const FaqArea = ({ style_2 }: any) => {
+const FaqArea = ({ style_2 }: { style_2?: boolean }) => {
   const { t } = useTranslation(["home"]);
   useEffect(() => {
     if (typeof window !== "undefined") {
-      // @ts-ignore - Bootstrap JS bundle doesn't have type definitions
+      // @ts-expect-error - Bootstrap JS bundle doesn't have type definitions
       import("bootstrap/dist/js/bootstrap.bundle.min.js");
     }
   }, []);

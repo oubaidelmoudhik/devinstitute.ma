@@ -1,5 +1,5 @@
 import { createContext, useContext } from "react";
-import { i18nConfig, Locale } from "./config";
+import { Locale } from "./config";
 
 // Import all translation files
 import commonEn from "./en/common.json";
@@ -87,7 +87,7 @@ export function useTranslation(
 export function createTranslationFunction(locale: Locale) {
   return (key: string, namespace: TranslationNamespace = "common"): string => {
     const translation = translations[locale][namespace];
-    const value = (translation as any)[key];
+    const value = (translation as Record<string, string>)[key];
 
     if (value === undefined) {
       // Return visible placeholder for missing translations

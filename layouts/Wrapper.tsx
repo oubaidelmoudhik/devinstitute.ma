@@ -1,10 +1,11 @@
-import ScrollToTop from "@/components/common/ScrollToTop";
+import React from "react";
+import WhatsAppButton from "@/components/common/WhatsAppButton";
 
-const Wrapper = ({ children }: any) => {
+const Wrapper = ({ children }: { children: React.ReactNode }) => {
   return (
     <>
       {children}
-      <ScrollToTop />
+      <WhatsAppButton />
     </>
   );
 };

@@ -2,8 +2,13 @@ User-agent: *
 Allow: /
 Allow: /service
 Allow: /contact
+Allow: /blog
+Allow: /fr
+Allow: /fr/service
+Allow: /fr/contact
+Allow: /fr/blog
 Disallow: /api/
-Disallow: /_next/
-Disallow: /src/
+Disallow: /admin/
+Disallow: /admin
 
 Sitemap: https://devagency.ma/sitemap.xml

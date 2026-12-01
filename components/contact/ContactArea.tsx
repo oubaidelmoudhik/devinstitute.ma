@@ -11,6 +11,7 @@ const ContactArea = () => {
     phone: "",
     subject: "",
     message: "",
+    website_hp: "",
   });
   const [status, setStatus] = useState<"idle" | "submitting" | "success" | "error">("idle");
   const [errorMessage, setErrorMessage] = useState("");
@@ -45,6 +46,7 @@ const ContactArea = () => {
           phone: "",
           subject: "",
           message: "",
+          website_hp: "",
         });
       } else {
         setStatus("error");
@@ -153,6 +155,16 @@ const ContactArea = () => {
                   <div className="divider-sm"></div>
 
                   <form onSubmit={handleSubmit}>
+                    <input
+                      type="text"
+                      name="website_hp"
+                      value={formData.website_hp}
+                      onChange={handleChange}
+                      style={{ display: "none" }}
+                      tabIndex={-1}
+                      autoComplete="off"
+                      aria-hidden="true"
+                    />
                     <div className="row g-4 g-xl-5">
                       <div className="col-12 col-lg-6">
                         <input

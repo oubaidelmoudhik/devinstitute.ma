@@ -22,8 +22,6 @@ export const metadata: Metadata = {
   },
 };
 
-export const dynamic = "force-dynamic";
-
 const Contact = () => {
   return (
     <>
@@ -31,7 +29,7 @@ const Contact = () => {
         titleKey="title_2"
         subtitleKey="title_3"
         isMainHeading={true}
-        background="/assets/img/bg-img/services.png"
+        background="/assets/img/bg-img/services.webp"
       />
       <ContactArea />
       <Cta2Area />

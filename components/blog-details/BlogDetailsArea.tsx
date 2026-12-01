@@ -3,6 +3,7 @@
 import { useContext, useState, useCallback } from "react"
 import Link from "next/link"
 import Image from "next/image"
+import Icon from "@/components/common/Icon"
 import { useRouter } from "next/navigation"
 import { getBlogPostBySlug, BLOG_POSTS, BLOG_CATEGORIES, BLOG_TAGS, SIDEBAR_RECENT_POSTS } from "@/data/blog-data"
 import { I18nContext } from "@/i18n"
@@ -78,6 +79,16 @@ const BlogDetailsArea = ({ slug }: BlogDetailsAreaProps) => {
   )
 
   const post = getBlogPostBySlug(slug || BLOG_POSTS[0]?.slug || "")
+  const blogPrefix = locale === "fr" ? "/fr/blog" : "/blog"
+
+  const navigateRandom = useCallback(() => {
+    const currentSlug = post?.slug || ""
+    const others = BLOG_POSTS.filter((p) => p.slug !== currentSlug)
+    const random = others[Math.floor(Math.random() * others.length)]
+    if (random) {
+      router.push(`${blogPrefix}/${random.slug}`)
+    }
+  }, [post?.slug, blogPrefix, router])
 
   if (!post) {
     return (
@@ -87,7 +98,7 @@ const BlogDetailsArea = ({ slug }: BlogDetailsAreaProps) => {
           <div className="row">
             <div className="col-12 text-center py-5">
               <h2>Post Not Found</h2>
-              <Link href="/blog" className="btn btn-primary mt-3">
+              <Link href={blogPrefix} className="btn btn-primary mt-3">
                 <span>BACK TO BLOG</span>
                 <span>BACK TO BLOG</span>
               </Link>
@@ -102,12 +113,6 @@ const BlogDetailsArea = ({ slug }: BlogDetailsAreaProps) => {
   const date = blogT(post.date)
   const content = post.content.map((c) => blogT(c))
   const quoteText = post.quote ? blogT(post.quote.text) : null
-
-  const navigateRandom = useCallback(() => {
-    const others = BLOG_POSTS.filter((p) => p.slug !== post.slug)
-    const random = others[Math.floor(Math.random() * others.length)]
-    router.push(`/blog/${random.slug}`)
-  }, [post.slug, router])
 
   return (
     <>
@@ -227,7 +232,7 @@ const BlogDetailsArea = ({ slug }: BlogDetailsAreaProps) => {
                     navigateRandom()
                   }}
                 >
-                  <span className="material-symbols-outlined">arrow_back</span>{" "}
+                  <Icon name="arrow_back" size={20} />{" "}
                   {blogT("prev_post")}
                 </a>
                 <a
@@ -238,9 +243,7 @@ const BlogDetailsArea = ({ slug }: BlogDetailsAreaProps) => {
                   }}
                 >
                   {blogT("next_post")} {" "}
-                  <span className="material-symbols-outlined">
-                    arrow_forward
-                  </span>
+                  <Icon name="arrow_forward" size={20} />
                 </a>
               </div>
 

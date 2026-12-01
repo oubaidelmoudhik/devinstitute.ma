@@ -3,7 +3,12 @@ import { COLORS, SOCIALS } from "@/data/constants";
 import Logo from "./Logo";
 import { useTranslation } from "@/i18n";
 
-const OffCanvas = ({ openCanvas, setOpenCavas }: any) => {
+interface OffCanvasProps {
+  openCanvas: boolean;
+  setOpenCavas: (open: boolean) => void;
+}
+
+const OffCanvas = ({ openCanvas, setOpenCavas }: OffCanvasProps) => {
   const { t } = useTranslation(["offcanvas"]);
 
   return (
@@ -60,8 +65,8 @@ const OffCanvas = ({ openCanvas, setOpenCavas }: any) => {
               <div>
                 <p>{t("phone_label", "offcanvas")}</p>
                 <h5 className="mb-0">
-                  <a href="tel:+212776932898" target="_blank">
-                    +212 776-932898
+                  <a href="tel:+212621360005" target="_blank">
+                    +212621360005
                   </a>
                 </h5>
               </div>

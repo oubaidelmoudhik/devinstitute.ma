@@ -6,7 +6,7 @@ import { useEffect } from "react";
 export default function ClientInitializer() {
   useEffect(() => {
     initGA();
-    // @ts-ignore
+    // @ts-expect-error - wowjs does not have official type declarations
     import("wowjs").then((WOW) => {
       new WOW.default.WOW().init();
     });

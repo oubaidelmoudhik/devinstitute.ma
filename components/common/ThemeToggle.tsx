@@ -1,4 +1,5 @@
 import React from "react";
+import Icon from "./Icon";
 
 interface ThemeToggleProps {
   theme: string;
@@ -37,9 +38,7 @@ const ThemeToggle: React.FC<ThemeToggleProps> = ({
           : `Following system preference (${theme === "light-mode" ? "light" : "dark"})`
       }
     >
-      <span className="material-symbols-outlined">
-        {theme === "light-mode" ? "bedtime" : "clear_day"}
-      </span>
+      <Icon name={theme === "light-mode" ? "bedtime" : "clear_day"} size={20} />
       {!userOverride && (
         <span className="system-indicator" title="Following system preference">
           <svg width="8" height="8" viewBox="0 0 8 8" fill="currentColor">

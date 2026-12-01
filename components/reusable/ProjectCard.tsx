@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Icon from "../common/Icon";
 
 interface ProjectCardProps {
   title: string;
@@ -18,8 +19,8 @@ export default function ProjectCard({
         <Image src={imgLink} alt={title} fill sizes="(max-width: 767px) 100vw, (max-width: 1199px) 50vw, 33vw" priority loading="eager" />
 
         <div className="portfolio-overlay-content d-flex align-items-center justify-content-between">
-          <a href={link} target="_blank">
-            <span className="material-symbols-outlined">arrow_outward</span>
+          <a href={link} target="_blank" rel="noopener noreferrer" aria-label={`View project ${title}`}>
+            <Icon name="arrow_outward" size={20} />
           </a>
         </div>
       </div>

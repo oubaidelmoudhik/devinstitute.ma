@@ -12,7 +12,7 @@ const Blog = () => {
       <Breacrumb
         title="Blog"
         subtitle="Blog"
-        background="/assets/img/bg-img/services.png"
+        background="/assets/img/bg-img/services.webp"
         isMainHeading={true}
       />
       <BlogArea />

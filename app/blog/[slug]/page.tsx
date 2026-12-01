@@ -6,8 +6,6 @@ import Cta2Area from "@/components/home/Cta2Area"
 import { BLOG_POSTS, BLOG_CATEGORIES, getBlogPostBySlug } from "@/data/blog-data"
 import blogEn from "@/i18n/en/blog.json"
 
-export const dynamic = "force-dynamic"
-
 export function generateStaticParams() {
   return BLOG_POSTS.map((post) => ({ slug: post.slug }))
 }

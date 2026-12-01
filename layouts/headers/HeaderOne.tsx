@@ -9,6 +9,7 @@ import Logo from "@/components/common/Logo";
 import LanguageToggle from "@/components/common/LanguageToggle";
 import ThemeToggle from "@/components/common/ThemeToggle";
 import OffCanvas from "@/components/common/OffCanvas";
+import Icon from "@/components/common/Icon";
 // import SearchArea from "../../common/SearchArea";
 
 interface HeaderOneProps {
@@ -128,7 +129,7 @@ const HeaderOne = ({ style_2 }: HeaderOneProps) => {
               aria-expanded="false"
               aria-label="Toggle navigation"
             >
-              <span className="material-symbols-outlined">view_cozy</span>
+              <Icon name="view_cozy" size={24} />
             </button>
 
             <div
@@ -138,7 +139,16 @@ const HeaderOne = ({ style_2 }: HeaderOneProps) => {
               <ul className="navbar-nav navbar-nav-scroll">
                 {menu_data.map((item, i) => (
                   <li key={i} className="nav-item">
-                    <Link href={item.link} className="nav-link">
+                    <Link
+                      href={
+                        locale === "fr"
+                          ? item.link === "/"
+                            ? "/fr"
+                            : `/fr${item.link}`
+                          : item.link
+                      }
+                      className="nav-link"
+                    >
                       {translateMenuTitle(item.title)}
                     </Link>
                   </li>

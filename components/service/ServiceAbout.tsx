@@ -13,7 +13,7 @@ const ServiceAbout = () => {
         <div
           className="about-left-side-bg bg-img"
           style={{
-            backgroundImage: `url(/assets/img/bg-img/services-about.png)`,
+            backgroundImage: `url(/assets/img/bg-img/services-about.webp)`,
           }}
         ></div>
 

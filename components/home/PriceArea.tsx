@@ -1,4 +1,6 @@
-const PriceArea = ({ style_2 }: any) => {
+import Icon from "../common/Icon";
+
+const PriceArea = ({ style_2 }: { style_2?: boolean }) => {
   return (
     <>
       <div className={` price-table-wrapper ${style_2 ? "" : "bg-secondary"}`}>
@@ -33,23 +35,23 @@ const PriceArea = ({ style_2 }: any) => {
 
                 <ul className="price-description list-unstyled">
                   <li>
-                    <span className="material-symbols-outlined">check</span> Web
+                    <Icon name="check" size={16} /> Web
                     & Mobile
                   </li>
                   <li>
-                    <span className="material-symbols-outlined">check</span> UI
+                    <Icon name="check" size={16} /> UI
                     Design Create
                   </li>
                   <li>
-                    <span className="material-symbols-outlined">check</span>{" "}
+                    <Icon name="check" size={16} />{" "}
                     Blockchain Development
                   </li>
                   <li>
-                    <span className="material-symbols-outlined">check</span>{" "}
+                    <Icon name="check" size={16} />{" "}
                     Full Website Design System
                   </li>
                   <li>
-                    <span className="material-symbols-outlined">check</span> One
+                    <Icon name="check" size={16} /> One
                     Year Support Included
                   </li>
                 </ul>
@@ -78,23 +80,23 @@ const PriceArea = ({ style_2 }: any) => {
 
                 <ul className="price-description list-unstyled">
                   <li>
-                    <span className="material-symbols-outlined">check</span> Web
+                    <Icon name="check" size={16} /> Web
                     & Mobile
                   </li>
                   <li>
-                    <span className="material-symbols-outlined">check</span> UI
+                    <Icon name="check" size={16} /> UI
                     Design Create
                   </li>
                   <li>
-                    <span className="material-symbols-outlined">check</span>{" "}
+                    <Icon name="check" size={16} />{" "}
                     Blockchain Development
                   </li>
                   <li>
-                    <span className="material-symbols-outlined">check</span>{" "}
+                    <Icon name="check" size={16} />{" "}
                     Full Website Design System
                   </li>
                   <li>
-                    <span className="material-symbols-outlined">check</span> One
+                    <Icon name="check" size={16} /> One
                     Year Support Included
                   </li>
                 </ul>
@@ -123,23 +125,23 @@ const PriceArea = ({ style_2 }: any) => {
 
                 <ul className="price-description list-unstyled">
                   <li>
-                    <span className="material-symbols-outlined">check</span> Web
+                    <Icon name="check" size={16} /> Web
                     & Mobile
                   </li>
                   <li>
-                    <span className="material-symbols-outlined">check</span> UI
+                    <Icon name="check" size={16} /> UI
                     Design Create
                   </li>
                   <li>
-                    <span className="material-symbols-outlined">check</span>{" "}
+                    <Icon name="check" size={16} />{" "}
                     Blockchain Development
                   </li>
                   <li>
-                    <span className="material-symbols-outlined">check</span>{" "}
+                    <Icon name="check" size={16} />{" "}
                     Full Website Design System
                   </li>
                   <li>
-                    <span className="material-symbols-outlined">check</span> One
+                    <Icon name="check" size={16} /> One
                     Year Support Included
                   </li>
                 </ul>

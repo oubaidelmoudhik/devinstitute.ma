@@ -1,8 +1,8 @@
 "use client";
 
 import { useState } from "react";
-
 import { useTranslation } from "@/i18n";
+import Icon from "../common/Icon";
 
 const services = [
   {
@@ -58,9 +58,7 @@ const ServiceArea = () => {
                       activeIndex === i ? "active" : ""
                     }`}
                   >
-                    <span className="material-symbols-outlined">
-                      {item.icon}
-                    </span>
+                    <Icon name={item.icon} size={32} />
                     <h2 className="service-title">
                       {t(item.titleKey, "service")}
                     </h2>

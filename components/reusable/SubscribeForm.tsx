@@ -3,6 +3,7 @@
 
 import { useTranslation } from "@/i18n";
 import { useState } from "react";
+import Icon from "../common/Icon";
 
 export default function SubscribeForm() {
   const { t } = useTranslation(["footer", "common"]);
@@ -35,7 +36,7 @@ export default function SubscribeForm() {
 
       setSubmitted(true);
       setEmail("");
-    } catch (err) {
+    } catch {
       setError(t("form_2", "common"));
     }
   };
@@ -52,9 +53,9 @@ export default function SubscribeForm() {
           onChange={(e) => setEmail(e.target.value)}
           required
         />
-        <button className="btn">
-          <span className="material-symbols-outlined">arrow_forward</span>
-          <span className="material-symbols-outlined">arrow_forward</span>
+        <button className="btn" aria-label="Subscribe">
+          <span><Icon name="arrow_forward" size={16} /></span>
+          <span><Icon name="arrow_forward" size={16} /></span>
         </button>
 
         {submitted && (

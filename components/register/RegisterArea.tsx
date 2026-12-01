@@ -1,6 +1,7 @@
  
 import  { useState } from 'react';
 import Link from 'next/link';
+import Icon from '@/components/common/Icon';
 
 const RegisterArea = () => {
   const [showPassword, setShowPassword] = useState(false);
@@ -27,9 +28,7 @@ const RegisterArea = () => {
                     <div className="col-12">
                       <div className="create-password eye-open">
                         <label htmlFor="cratePassword" onClick={() => setShowPassword(!showPassword)}>
-                          <span className="material-symbols-outlined create-password-label">
-                            {showPassword ? "visibility_off" : "visibility"}
-                          </span>
+                          <Icon name={showPassword ? "bedtime" : "clear_day"} size={20} />
                         </label>
                         <input
                           type={showPassword ? "text" : "password"}

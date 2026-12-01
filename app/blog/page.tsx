@@ -24,8 +24,6 @@ export const metadata: Metadata = {
   },
 }
 
-export const dynamic = "force-dynamic"
-
 function BlogAreaFallback() {
   return (
     <div className="blog-page-wrap">
@@ -50,7 +48,7 @@ function BlogAreaFallback() {
 const BlogPage = () => {
   return (
     <>
-      <Breacrumb titleKey="title_5" subtitleKey="title_5" isMainHeading background="/assets/img/bg-img/services.png" />
+      <Breacrumb titleKey="title_5" subtitleKey="title_5" isMainHeading background="/assets/img/bg-img/services.webp" />
       <Suspense fallback={<BlogAreaFallback />}>
         <BlogArea />
       </Suspense>

@@ -55,6 +55,7 @@ const BlogArea = () => {
 
   const i18nCtx = useContext(I18nContext)
   const locale = i18nCtx?.locale || "en"
+  const blogPrefix = locale === "fr" ? "/fr/blog" : "/blog"
   const blogT = useMemo(() => createBlogTranslator(locale), [locale])
 
   const [searchQuery, setSearchQuery] = useState(searchParams.get("search") || "")
@@ -248,11 +249,11 @@ const BlogArea = () => {
                             </>
                           )}
                         </div>
-                        <Link className="post-title mb-2" href={`/blog/${post.slug}`}>
+                        <Link className="post-title mb-2" href={`${blogPrefix}/${post.slug}`}>
                           {title}
                         </Link>
                         <p className="mb-4">{excerpt}</p>
-                        <Link href={`/blog/${post.slug}`} className="btn btn-primary">
+                        <Link href={`${blogPrefix}/${post.slug}`} className="btn btn-primary">
                           <span>{blogT("read_more")}</span>
                           <span>{blogT("read_more")}</span>
                         </Link>

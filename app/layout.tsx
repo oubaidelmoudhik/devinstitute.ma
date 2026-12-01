@@ -1,9 +1,12 @@
+import "bootstrap/dist/css/bootstrap.min.css";
+import "../styles/template.css";
+import "../styles/style.scss";
+
 import React from "react";
 import ClientLayout from "./ClientLayout";
 import { Analytics } from "@vercel/analytics/react";
 import type { Metadata } from "next";
 import { Raleway, Unbounded } from "next/font/google";
-import criticalCSS from "../data/critical-css";
 
 const raleway = Raleway({
   subsets: ["latin"],
@@ -80,10 +83,9 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${(raleway as any).variable} ${(unbounded as any).variable}`}
+      className={`${raleway.variable} ${unbounded.variable}`}
     >
       <head>
-        <style>{criticalCSS}</style>
         <link
           rel="preload"
           href="/assets/img/bg-img/underHero.webp"

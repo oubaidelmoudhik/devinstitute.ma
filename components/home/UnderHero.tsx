@@ -7,7 +7,7 @@ import { useTranslation } from "@/i18n";
 import Count from "../common/count";
 import Image from "next/image";
 
-const UnderHero = ({ style_2 }: any) => {
+const UnderHero = ({ style_2 }: { style_2?: boolean }) => {
   const { t } = useTranslation(["home"]);
 
   useEffect(() => {

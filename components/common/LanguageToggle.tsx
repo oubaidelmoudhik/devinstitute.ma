@@ -1,4 +1,5 @@
 import React from "react";
+import Icon from "./Icon";
 
 interface LanguageToggleProps {
   currentLanguage: string;
@@ -37,9 +38,7 @@ const LanguageToggle: React.FC<LanguageToggleProps> = ({
           : `Following system language (${currentLanguage === "en" ? "English" : "French"})`
       }
     >
-      <span className="material-symbols-outlined">
-        language
-      </span>
+      <Icon name="language" size={20} />
       {!userOverride && (
         <span className="system-indicator" title="Following system language">
           <svg width="8" height="8" viewBox="0 0 8 8" fill="currentColor">

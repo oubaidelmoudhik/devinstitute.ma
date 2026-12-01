@@ -11,7 +11,7 @@ export const SOCIALS = {
   facebook: "https://www.facebook.com/devagency.ma",
   instagram: "https://www.instagram.com/devagency.ma",
   whatsapp:
-    "https://wa.me/212776932898?text=Bonjour%20!%20Je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20vos%20services%20de%20d%C3%A9veloppement%20web.%20Pouvez-vous%20me%20donner%20plus%20d'informations%20%3F",
+    "https://wa.me/212621360005?text=Bonjour%20!%20Je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20vos%20services%20de%20d%C3%A9veloppement%20web.%20Pouvez-vous%20me%20donner%20plus%20d'informations%20%3F",
 };
 
 export const LOGO = {
@@ -45,7 +45,6 @@ export const COUNTER_DATA = [
 
 export const IMAGES = {
   underHero: "/assets/img/bg-img/underHero.webp",
-  hero: "/assets/large-img/bg-img/hero.png",
 };
 
 // projectData.js
